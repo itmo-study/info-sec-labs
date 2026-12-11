@@ -1,0 +1,6 @@
+raw/
+session/
+reports/
+!reports/*.md
+artifacts/
+proof/
